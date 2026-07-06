@@ -213,30 +213,24 @@ local uselessEnglishWords = {
     elo = true,
     xyz = true,
     oppenheimer = true,
-
-    ["UPDATE: 50"] = true,
-    ["UPDATED DICTIONARY"] = true,
-    ["Added 35% New Words that works"] = true,
-    ["WARNING"] = true,
-    ["NEVER JOIN PRO SERVERS"] = true,
-
+    ["update:50"] = true,
+    ["updateddictionary"] = true,
+    ["added35%newwordsthatworks"] = true,
+    ["warning"] = true,
+    ["neverjoinproservers"] = true,
     riniclippedthisx = true,
     rattledtoastclippedthisx = true,
     alexnofakesolvesforalex = true,
     boxaalimstopgivingmefakesolvesx = true,
     aceabrowhataretheselongsolves = true,
-
     imax = true,
     afb = true,
     afd = true,
     bks = true,
     fsafeds = true,
-
     helloeveryoneiwouldliketoaddresstherecentaccusationsclaimingthatiamusingcheatsinthegameiwanttoclearlystatethatidonotuseanyformofcheatingorunfairassistanceihaveonlyrecentlystartedplayingandmyperformanceisbasedentirelyonmyownskillsandexperienceinreallifeiworkwiththeoxfordenglishdictionarywhichmeansiregularlyworkwithenglishvocabularyataprofessionallevelbecauseofthisbackgroundiamnaturallyfastatrecognizingandtypingwordsmyprogressintherankingsissimplytheresultofpracticeexperienceandfamiliaritywiththelanguageihavenointentionofmisleadinganyoneandiamfullyconfidentinmyabilitiesifnecessaryicanevenprovideproofofmyemplox = true,
-
     hlplsnomoreimacheater = true,
     xiloveskrylorspaghetti = true,
-
     bkg = true,
     bkbndr = true,
     bkgd = true,
@@ -246,14 +240,10 @@ local uselessEnglishWords = {
     fs = true,
     rae = true,
     allez = true,
-
     urgullibleifyoutypethis = true,
-
     aeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae = true,
-
     trallalero = true,
     trallaleros = true,
-
     ineskiwistopspamming = true,
     aceasingeringermaterialistically = true,
     olarapexionalization = true,
@@ -270,15 +260,13 @@ local uselessEnglishWords = {
     zenithclippedthisx = true,
     sulaimanishowspeedisaurus = true,
     rigsseurandrglementischangedto = true,
-
     pseudopseudocounterpsycholearnerschemings = true,
     frouxisesemptedlinesses = true,
     santhroxmetanaftellometries = true,
     pseudoxylitolimitlies = true,
     pneumatchilarroxificatedly = true,
-
-    ["Pseudomorphantoloromasoxoxp olobotoriopologistically"] = true,
-    ["Metamertselamotoralocateusmedaginxallefortromaquontaphobically"] = true,
+    ["pseudomorphantoloromasoxoxpolobotoriopologistically"] = true,
+    ["metamertselamotoralocateusmedaginxallefortromaquontaphobically"] = true,
 }
 local usefulEnglishWords = {
     larp = true,
