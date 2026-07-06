@@ -213,12 +213,32 @@ local uselessEnglishWords = {
     elo = true,
     xyz = true,
     oppenheimer = true,
+    [UPDATE: 50] = true,
+    [UPDATED DICTIONARY] = true,
+    [Added 35% New Words that works] = true,
+    [WARNING] = true,
+    [NEVER JOIN PRO SERVERS] = true,
+    riniclippedthisx = true,
+    rattledtoastclippedthisx = true,
+    alexnofakesolvesforalex = true,
+    boxaalimstopgivingmefakesolvesx = true,
+    aceabrowhataretheselongsolves = true,
+    imax = true,
+    afb = true,
+    afd = true,
+    bks = true,
+    fsafeds = true,
+    helloeveryoneiwouldliketoaddresstherecentaccusationsclaimingthatiamusingcheatsinthegameiwanttoclearlystatethatidonotuseanyformofcheatingorunfairassistanceihaveonlyrecentlystartedplayingandmyperformanceisbasedentirelyonmyownskillsandexperienceinreallifeiworkwiththeoxfordenglishdictionarywhichmeansiregularlyworkwithenglishvocabularyataprofessionallevelbecauseofthisbackgroundiamnaturallyfastatrecognizingandtypingwordsmyprogressintherankingsissimplytheresultofpracticeexperienceandfamiliaritywiththelanguageihavenointentionofmisleadinganyoneandiamfullyconfidentinmyabilitiesifnecessaryicanevenprovideproofofmyemplox = true,
+    hlplsnomoreimacheater = true,
+    xiloveskrylorspaghetti = true,
 }
 
 local usefulEnglishWords = {
     larp = true,
     larping = true,
     larper = true,
+    fsr = true,
+    so = true,
 }
 
 
