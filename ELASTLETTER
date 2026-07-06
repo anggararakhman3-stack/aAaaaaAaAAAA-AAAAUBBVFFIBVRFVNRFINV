@@ -231,6 +231,15 @@ local uselessEnglishWords = {
     helloeveryoneiwouldliketoaddresstherecentaccusationsclaimingthatiamusingcheatsinthegameiwanttoclearlystatethatidonotuseanyformofcheatingorunfairassistanceihaveonlyrecentlystartedplayingandmyperformanceisbasedentirelyonmyownskillsandexperienceinreallifeiworkwiththeoxfordenglishdictionarywhichmeansiregularlyworkwithenglishvocabularyataprofessionallevelbecauseofthisbackgroundiamnaturallyfastatrecognizingandtypingwordsmyprogressintherankingsissimplytheresultofpracticeexperienceandfamiliaritywiththelanguageihavenointentionofmisleadinganyoneandiamfullyconfidentinmyabilitiesifnecessaryicanevenprovideproofofmyemplox = true,
     hlplsnomoreimacheater = true,
     xiloveskrylorspaghetti = true,
+bkg = true,
+bkbndr = true,
+bkgd = true,
+bklr = true,
+bkl = true,
+bkt = true,
+fs = true,
+rae = true,
+allez = true,
 }
 
 local usefulEnglishWords = {
